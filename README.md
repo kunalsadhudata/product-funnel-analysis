@@ -1,11 +1,11 @@
-
+﻿
 # Product Funnel & Conversion Drop-off Analysis
 
 An end-to-end e-commerce product analytics project investigating customer conversion, behavioral segmentation, purchase-value concentration, and potential conversion improvement opportunities using PostgreSQL, Python, statistical analysis, and Tableau.
 
 **42.4 million source events | 849,220 analyzed events | 60,939 customers | 3 interactive dashboards**
 
-[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/kunalsadhu.data/viz/product_funnel_dashboard/FinancialImpactScenarioAnalysis) · [Download Tableau Workbook](dashboard/product_funnel_dashboard.twbx) · [Dataset Source](https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store)
+[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/kunalsadhu.data/viz/product_funnel_dashboard/ExecutiveOverview) · [Download Tableau Workbook](dashboard/product_funnel_dashboard.twbx) · [Dataset Source](https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store)
 
 ---
 
@@ -60,7 +60,7 @@ Presents historical purchase-event value, hypothetical participation improvement
 
 **Interactive resources:**
 
-- [Published Tableau Workbook](https://public.tableau.com/app/profile/kunalsadhu.data/viz/product_funnel_dashboard/FinancialImpactScenarioAnalysis)
+- [Published Tableau Workbook](https://public.tableau.com/app/profile/kunalsadhu.data/viz/product_funnel_dashboard/ExecutiveOverview)
 - [Tableau Public Portfolio](https://public.tableau.com/app/profile/kunalsadhu.data/vizzes)
 - [Download Packaged Tableau Workbook](dashboard/product_funnel_dashboard.twbx)
 - [Dashboard Documentation](dashboard/dashboard_exports/BUILD_GUIDE.md)

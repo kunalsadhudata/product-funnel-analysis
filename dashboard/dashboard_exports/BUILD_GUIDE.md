@@ -1,4 +1,4 @@
-# Final Tableau Dashboard Documentation
+﻿# Final Tableau Dashboard Documentation
 
 ## Published Dashboard Structure
 
@@ -12,7 +12,7 @@ The final Tableau Public workbook contains three dashboards:
 
 ## Published Resources
 
-- [Interactive Tableau Workbook](https://public.tableau.com/app/profile/kunalsadhu.data/viz/product_funnel_dashboard/FinancialImpactScenarioAnalysis)
+- [Interactive Tableau Workbook](https://public.tableau.com/app/profile/kunalsadhu.data/viz/product_funnel_dashboard/ExecutiveOverview)
 - [Packaged Tableau Workbook](../product_funnel_dashboard.twbx)
 - [Executive Overview Screenshot](../screenshots/01_executive_overview.png)
 - [Customer Behavior Screenshot](../screenshots/02_customer_behavior.png)
