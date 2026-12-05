@@ -117,14 +117,35 @@ Related documentation includes:
 
 The same funnel keys, stage-ordering rules, and KPI denominators should be reproduced consistently in PostgreSQL and Tableau.
 
-## 11. Future Validation
+## 11. Validation and Completion Status
 
-The following activities remain for subsequent phases:
+The project has progressed from dataset selection and
+initial funnel definition through data preparation,
+analysis, financial modeling, and dashboard publication.
 
-- Data cleaning and transformation validation.
-- PostgreSQL schema and loading validation.
-- SQL-to-Python funnel reconciliation.
-- Category, brand, and price segmentation.
-- Revenue proxy validation.
-- Dashboard KPI reconciliation.
-- Business recommendation and experiment design.
+| Validation Activity | Status |
+|---|---|
+| Customer sampling and event-count reconciliation | Passed |
+| Data cleaning and transformation validation | Passed |
+| Cleaned CSV read-back verification | Passed |
+| PostgreSQL schema and data loading validation | Completed |
+| Pre-cleaning and post-cleaning funnel reconciliation | Passed |
+| Customer behavior and segmentation analysis | Completed |
+| Purchase-event value analysis | Completed |
+| Financial scenario and sensitivity analysis | Completed |
+| Tableau dashboard development and publication | Completed |
+| Business recommendations | Documented |
+| A/B experiment design | Proposed - Not Conducted |
+
+## 12. Remaining Analytical Limitations
+
+- Fresh-clone end-to-end reproducibility has not been
+  independently verified.
+- Recorded purchase-event value is a proxy for revenue.
+- The currency of recorded prices remains unverified.
+- Purchase events do not necessarily represent unique orders.
+- Observational associations do not establish causality.
+- Financial scenarios are hypothetical, not forecasts.
+- The proposed randomized experiment has not been conducted.
+- Customer-level event-count reconciliation does not
+  independently establish row-level identity.

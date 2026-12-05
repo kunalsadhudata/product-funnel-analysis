@@ -1,3 +1,48 @@
+# Final Tableau Dashboard Documentation
+
+## Published Dashboard Structure
+
+The final Tableau Public workbook contains three dashboards:
+
+| Dashboard | Analytical Purpose |
+|---|---|
+| Executive Overview | Core KPIs, conversion funnel and drop-off analysis |
+| Customer Behavior & Segmentation | Customer activity, purchase participation and value contribution |
+| Financial Impact & Scenario Analysis | Historical purchase-event value, hypothetical improvement scenarios and sensitivity analysis |
+
+## Published Resources
+
+- [Interactive Tableau Workbook](https://public.tableau.com/app/profile/kunalsadhu.data/viz/product_funnel_dashboard/FinancialImpactScenarioAnalysis)
+- [Packaged Tableau Workbook](../product_funnel_dashboard.twbx)
+- [Executive Overview Screenshot](../screenshots/01_executive_overview.png)
+- [Customer Behavior Screenshot](../screenshots/02_customer_behavior.png)
+- [Financial Impact Screenshot](../screenshots/03_financial_impact.png)
+
+## Data Architecture
+
+The dashboards use six prepared analytical CSV exports.
+They are not live-connected to PostgreSQL.
+
+Customer-level, journey-level and purchase-event metrics
+are maintained as distinct analytical grains.
+
+Financial scenarios are hypothetical, and the currency
+of recorded purchase-event values remains unverified.
+
+## Historical Build Guide
+
+The original development guide is retained below for
+technical reference and development history.
+
+It describes an earlier five-dashboard design rather
+than the final published three-dashboard workbook.
+
+The final published workbook and dashboard screenshots
+take precedence over the historical layout instructions.
+
+---
+
+
 # Tableau build guide: Product Funnel and Conversion Drop-off (Phase 08)
 
 Everything here uses only verified results from the Dashboard Handoff Pack. Missing items stay marked MISSING. Tableau Public Desktop, about 40 minutes.
